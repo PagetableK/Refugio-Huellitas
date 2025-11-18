@@ -27,9 +27,9 @@ def menu():
                 # Recuperar el nivel del inicio de sesión
                 nivel = iniciar_sesion(lista_usuarios)
 
-                if nivel == 1:
+                if nivel == "1":
                     menu_admin()
-                elif nivel == 0:
+                elif nivel == "0":
                     menu_usuario()
                 else:
                     pass
