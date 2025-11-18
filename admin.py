@@ -13,22 +13,22 @@ def menu_admin():
 6. Cerrar sesión
 \nSelección: """)
         # Agregar un animal
-        if opcion == 1:
+        if opcion == "1":
             pass
         # Actualizar un animal
-        elif opcion == 2:
+        elif opcion == "2":
             pass
         # Eliminar un animal
-        elif opcion == 3:
+        elif opcion == "3":
             pass
         # Ver animales
-        elif opcion == 4:
+        elif opcion == "4":
             pass
         # Agregar otro admin
-        elif opcion == 5:
+        elif opcion == "5":
             pass
         # Cerrar sesión
-        elif opcion == 6:
+        elif opcion == "6":
             break
         # Opción no válida
         else:
