@@ -10,13 +10,13 @@ def menu_usuario():
 3. Cerrar sesión
 \nSelección: """)
         # Ver animales
-        if opcion == 1:
+        if opcion == "1":
             pass
         # Adoptar un animal
-        elif opcion == 2:
+        elif opcion == "2":
             pass
         # Cerrar sesión
-        elif opcion == 3:
+        elif opcion == "3":
             break
         # Opción no válida
         else:
